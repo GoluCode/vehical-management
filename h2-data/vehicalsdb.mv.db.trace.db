@@ -1,0 +1,6 @@
+2025-08-14 22:34:14.430156+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CAR" not found (this database is empty); SQL statement:
+select c1_0.id,c1_0.color,c1_0.make,c1_0.manufactureYear,c1_0.model from Car c1_0 where c1_0.id=? [42104-232]
+2025-08-14 22:34:14.527678+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CAR" not found (this database is empty); SQL statement:
+select c1_0.id,c1_0.color,c1_0.make,c1_0.manufactureYear,c1_0.model from Car c1_0 [42104-232]
